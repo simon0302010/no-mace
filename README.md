@@ -1,3 +1,5 @@
+<img src="src/main/resources/assets/no-mace/icon.png" width="128" alt="No Mace logo">
+
 # No Mace
 
 A server-side Fabric mod for **Minecraft 26.3** that removes the Mace from the game, in every dimension.

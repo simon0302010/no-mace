@@ -12,6 +12,7 @@
 		"issues": "https://github.com/simon0302010/no-mace/issues"
 	},
 	"license": "MIT",
+	"icon": "assets/no-mace/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
