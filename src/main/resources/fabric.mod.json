@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "no-mace",
+	"version": "${version}",
+	"name": "No Mace",
+	"description": "Deaktiviert die Mace (Streitkolben) vollständig: kein Rezept, und jede Mace wird in allen Dimensionen sofort entfernt. Rein serverseitig.",
+	"authors": [
+		"Simon"
+	],
+	"contact": {
+		"sources": "https://github.com/simon0302010/no-mace",
+		"issues": "https://github.com/simon0302010/no-mace/issues"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"de.simon.nomace.NoMace"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

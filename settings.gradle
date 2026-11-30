@@ -1,0 +1,14 @@
+pluginManagement {
+	repositories {
+		maven {
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		// Mirror of Maven Central (more reliable in some networks)
+		maven { url = 'https://maven-central.storage-download.googleapis.com/maven2/' }
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+
+rootProject.name = 'no-mace'
